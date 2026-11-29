@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "3ec9cbdae4722036c3b760ae13e99aafbc3279ea8948a06369e9d3233dc3d7a0",
+  "bench": "assembly",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.170.0",
+    "context": "none",
+    "development_id": "20261128T171116802819_assembly_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "126ec53d9c9d0820210110992e331e2a1074bdee6524c52be1d32fd6b80d5a9d",
+    "mode": "agent",
+    "model": "gpt-rosalind-5.5",
+    "prompt_sha256": "56835c18b4db744226609cb2f50412f12da320dbe479fdfacb5f0ff2fea12547",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "Grayling"
+}
